@@ -17,6 +17,10 @@ ARC Raiders 2.9 (Flickering Flames Part Two) support and MetaForge quest data sy
 
 - Quest XP was missing for almost every quest after MetaForge moved it to a new rewards field
 
+### Changed
+
+- Updated `@types/react` and `@types/node` to match the `@raycast/api` runtime
+
 ## [1.7.0] - 2026-10-08
 
 Frozen Trail update support and MetaForge API sync.
