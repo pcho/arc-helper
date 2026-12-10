@@ -29,6 +29,21 @@ declare namespace Preferences {
   export type Blueprints = ExtensionPreferences & {}
 }
 
+declare namespace Preferences {
+  namespace Widgets {
+    export type UpcomingEvents = ExtensionPreferences & {
+  /** Map - Only show events on this map */
+  "map": "all" | "Dam" | "Spaceport" | "Buried City" | "Blue Gate" | "Stella Montis" | "Riven Tides" | "Pendola Pass"
+}
+    export type NextEvent = ExtensionPreferences & {
+  /** Map - Only count down to events on this map */
+  "map": "all" | "Dam" | "Spaceport" | "Buried City" | "Blue Gate" | "Stella Montis" | "Riven Tides" | "Pendola Pass"
+}
+    export type ErmalOffers = ExtensionPreferences & {}
+    export type BlueprintProgress = ExtensionPreferences & {}
+  }
+}
+
 declare namespace Arguments {
   /** Arguments passed to the `search-items` command */
   export type SearchItems = {}

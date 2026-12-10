@@ -6,6 +6,7 @@ Frozen Trail update support and MetaForge API sync.
 
 ### Added
 
+- **Widgets** - Four Root Search widgets: Upcoming Events, a Next Event countdown (both filterable by map), Ermal's Offers and Blueprint Progress by rarity
 - **Pendola Pass** - New Frozen Trail map in Open Map
 - **Crafting & Sources** - Item details now show the crafting recipe, what it recycles into, what recycles into it, what it is used to craft, compatible mods, which ARCs drop it and which traders sell it (and for how much)
 - **Item Overviews** - Item details include MetaForge's full write-up, plus cosmetic variants for outfits and other cosmetics
